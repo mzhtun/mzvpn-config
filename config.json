@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-09",
   "subscriptions": {
     "vless": [
@@ -14,7 +14,9 @@
     ]
   },
   "servers": {
-    "vless": [],
+    "vless": [
+      "vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@144.31.62.205:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=31cge.67resserv67.info&pbk=ev-NKBEGGWsoiRwEuzzU-3SV5XsFyjSyDTi4F601MH0&sid=29455a3a790acbd0&type=tcp&headerType=none#Germany%20Frankfurt"
+    ],
     "hysteria2": []
   }
 }
