@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "updated": "2026-12-09",
+  "subscriptions": {
+    "vless": [
+      "https://raw.githubusercontent.com/mehrtat/vless-collector/main/vless.txt",
+      "https://cdn.jsdelivr.net/gh/mehrtat/vless-collector@main/vless.txt",
+      "https://raw.githubusercontent.com/wiki/gfpcom/free-proxy-list/lists/vless.txt"
+    ],
+    "hysteria2": [
+      "https://radarhub.top/by-protocol/hysteria2.txt",
+      "https://cdn.jsdelivr.net/gh/morpheusadam/v2ray-config@main/subs/bundles/hysteria2.txt",
+      "https://cdn.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/filtered/subs/hysteria2.txt"
+    ]
+  },
+  "servers": {
+    "vless": [],
+    "hysteria2": []
+  }
+}
